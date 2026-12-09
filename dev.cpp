@@ -3,6 +3,7 @@ using namespace std;
 
 void greet(){
   cout << "Selamat Datang" << endl;
+  cout << "Siapa Namamu?" << endl;
 }
 
 int main(){
