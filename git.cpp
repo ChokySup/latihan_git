@@ -18,5 +18,6 @@ int main(){
 		}
 		cout << ", ";
 	}
+	cout << "Program Finished !!!" << endl;
 	return 0;
 }
